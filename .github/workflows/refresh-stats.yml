@@ -105,7 +105,7 @@ jobs:
           hide-border: true
           hide: markdown,xml,asciidoc,html,handlebars
           langs-count: 8
-          weighting: balanced
+          weighting: expertise
           exclude-repo: "overtype,homebrew-tap,slidev-extensions"
 
       - name: Generate Top Languages - Light
@@ -120,7 +120,7 @@ jobs:
           hide-border: true
           hide: markdown,xml,asciidoc,html,handlebars
           langs-count: 8
-          weighting: balanced
+          weighting: expertise
           exclude-repo: "overtype,homebrew-tap,slidev-extensions"
 
       - name: Generate Top Languages - Default
@@ -133,7 +133,7 @@ jobs:
           layout: compact
           hide: markdown,xml,html,asciidoc,handlebars
           langs-count: 8
-          weighting: balanced
+          weighting: expertise
           exclude-repo: "overtype,homebrew-tap,slidev-extensions"
 
       - name: Commit report
