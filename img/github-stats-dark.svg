@@ -100,7 +100,7 @@
     <g data-testid="rank-circle"
           transform="translate(390.5, 47.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
-        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="18.83" />
+        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="18.82" />
         <g class="rank-text">
           <text x="-5" y="3" alignment-baseline="central"
                 dominant-baseline="central" text-anchor="middle"
@@ -171,7 +171,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Total Repositories:</text>
-      <text class="stat bold" x="219.01" y="12.5">91</text>
+      <text class="stat bold" x="219.01" y="12.5">90</text>
     </g>
   </g>
     </svg>
