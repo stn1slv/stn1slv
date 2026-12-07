@@ -134,7 +134,7 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="159.9482613679786"
+          width="169.48117256458013"
           height="8"
           fill="#3572A5"
         />
@@ -142,9 +142,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="159.9482613679786"
+          x="169.48117256458013"
           y="0"
-          width="119.37959495605655"
+          width="126.49461494857884"
           height="8"
           fill="#00ADD8"
         />
@@ -152,9 +152,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="279.32785632403517"
+          x="295.975787513159"
           y="0"
-          width="67.08330149025602"
+          width="71.08146408616082"
           height="8"
           fill="#b07219"
         />
@@ -162,19 +162,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="346.4111578142912"
+          x="367.0572515993198"
           y="0"
-          width="31.964157432174243"
-          height="8"
-          fill="#89e051"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="378.37531524646545"
-          y="0"
-          width="17.24088651127245"
+          width="18.26844278888979"
           height="8"
           fill="#427819"
         />
@@ -182,9 +172,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="395.6162017577379"
+          x="385.32569438820957"
           y="0"
-          width="11.440810087886893"
+          width="12.122681998542392"
           height="8"
           fill="#384d54"
         />
@@ -192,9 +182,19 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="407.0570118456248"
+          x="397.448376386752"
           y="0"
-          width="15.41765380206343"
+          width="19.016033686938215"
+          height="8"
+          fill="#89e051"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="406.4644100736902"
+          y="0"
+          width="15.740545793181635"
           height="8"
           fill="#C1F12E"
         />
@@ -202,9 +202,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="412.47466564768825"
+          x="412.20495586687184"
           y="0"
-          width="14.525334352311807"
+          width="14.795044133128188"
           height="8"
           fill="#77d9fb"
         />
@@ -218,7 +218,7 @@
         Python
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        38.4%
+        40.6%
       </text>
     </g>
   </g>
@@ -229,7 +229,7 @@
         Go
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        28.6%
+        30.3%
       </text>
     </g>
   </g>
@@ -240,39 +240,39 @@
         Java
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        16.1%
+        17.0%
       </text>
     </g>
   </g>
 <g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#89e051" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell
-      </text>
-      <text x="180" y="10" class='lang-name' text-anchor="end">
-        7.7%
-      </text>
-    </g>
-  </g></g><g transform="translate(225, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#427819" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Makefile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        4.1%
+        4.4%
       </text>
     </g>
-  </g>
-<g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
+  </g></g><g transform="translate(225, 0)"><g transform="translate(0, 0)">
+    <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#384d54" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Dockerfile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        2.7%
+        2.9%
+      </text>
+    </g>
+  </g>
+<g transform="translate(0, 25)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#89e051" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Shell
+      </text>
+      <text x="180" y="10" class='lang-name' text-anchor="end">
+        2.2%
       </text>
     </g>
   </g>
@@ -283,7 +283,7 @@
         Batchfile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        1.3%
+        1.4%
       </text>
     </g>
   </g>
