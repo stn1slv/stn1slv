@@ -3,7 +3,7 @@ title: "Agent skills for Mule 4: I built for the interface, not the platform"
 description: Why I started mule-agent-skills, a community set of Agent Skills for implementing Mule 4 integration interfaces from a specification, how it differs from MuleSoft's official skills, and what 36 runs on harder tasks show and do not show.
 seo-title: Agent skills for implementing Mule 4 interfaces from a specification
 seo-description: A comparison of the community mule-agent-skills project with MuleSoft's official skills for spec-driven Mule 4 integration work across several applications, with measured results and limits.
-published-at:
+published-at: https://www.linkedin.com/pulse/agent-skills-mule-4-i-built-interface-platform-stanislav-deviatov-vjmsf
 author: Stanislav Deviatov
 date: Dec-2026
 language: en
@@ -62,13 +62,15 @@ claude plugin marketplace add stn1slv/mule-agent-skills
 claude plugin install mule-agent-skills@mule-agent-skills
 ```
 
-The same plugin installs in GitHub Copilot CLI, although I have evaluated the skills with Claude Code only. For other agents that read `SKILL.md`, such as Cursor, Codex or Gemini CLI, the GitHub CLI installs one skill at a time:
+The same plugin installs in GitHub Copilot CLI, although I have evaluated the skills with Claude Code only. For other agents that read `SKILL.md`, such as Cursor, Codex or Gemini CLI, the GitHub CLI installs the skills one by one. Install all five, because `mule-interface` only plans the work and hands it to the other four:
 
 ```
-gh skill install stn1slv/mule-agent-skills plugins/mule-agent-skills/skills/mule-flows --agent <agent>
+for s in mule-flows mule-dataweave mule-munit mule-project mule-interface; do
+  gh skill install stn1slv/mule-agent-skills plugins/mule-agent-skills/skills/$s --agent <agent>
+done
 ```
 
-Replace `mule-flows` with `mule-munit`, `mule-dataweave`, `mule-project` or `mule-interface` for the other skills. `mule-interface` only routes the work to the other four, so install them too. Keep the full `plugins/...` path: the skill name alone installs the source folder in `skills/`, which does not include the check scripts. The [README](https://github.com/stn1slv/mule-agent-skills#readme) has the details. It is a community project, not affiliated with or endorsed by MuleSoft or Salesforce.
+Keep the full path: it points to the copy of each skill that includes the check scripts. The [README](https://github.com/stn1slv/mule-agent-skills#readme) has the details. It is a community project, not affiliated with or endorsed by MuleSoft or Salesforce.
 
 ## What the numbers show
 
