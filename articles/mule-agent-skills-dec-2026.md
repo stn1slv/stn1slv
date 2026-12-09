@@ -1,8 +1,8 @@
 ---
 title: "Agent skills for Mule 4: I built for the interface, not the platform"
 description: Why I started mule-agent-skills, a community set of Agent Skills for implementing Mule 4 integration interfaces from a specification, how it differs from MuleSoft's official skills, and what 36 runs on harder tasks show and do not show.
-seo-title: Agent skills for implementing Mule 4 interfaces from a specification
-seo-description: A comparison of the community mule-agent-skills project with MuleSoft's official skills for spec-driven Mule 4 integration work across several applications, with measured results and limits.
+seo-title: "Mule 4 Agent Skills vs MuleSoft Official Skills: 36 Runs"
+seo-description: "On harder Mule 4 tasks, mule-agent-skills passed 10 of 12 runs, MuleSoft's official package 8 and no skills 5, with the fewest tokens. Results and caveats."
 published-at: https://www.linkedin.com/pulse/agent-skills-mule-4-i-built-interface-platform-stanislav-deviatov-vjmsf
 author: Stanislav Deviatov
 date: Dec-2026
@@ -65,8 +65,10 @@ claude plugin install mule-agent-skills@mule-agent-skills
 The same plugin installs in GitHub Copilot CLI, although I have evaluated the skills with Claude Code only. For other agents that read `SKILL.md`, such as Cursor, Codex or Gemini CLI, the GitHub CLI installs the skills one by one. Install all five, because `mule-interface` only plans the work and hands it to the other four:
 
 ```
-for s in mule-flows mule-dataweave mule-munit mule-project mule-interface; do
-  gh skill install stn1slv/mule-agent-skills plugins/mule-agent-skills/skills/$s --agent <agent>
+for s in mule-flows mule-dataweave mule-munit \
+         mule-project mule-interface; do
+  gh skill install stn1slv/mule-agent-skills \
+    plugins/mule-agent-skills/skills/$s --agent <agent>
 done
 ```
 
