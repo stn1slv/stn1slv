@@ -134,7 +134,7 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="172.85386819484242"
+          width="179.74359765504474"
           height="8"
           fill="#3572A5"
         />
@@ -142,9 +142,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="172.85386819484242"
+          x="179.74359765504474"
           y="0"
-          width="125.15974212034385"
+          width="121.94129898179575"
           height="8"
           fill="#00ADD8"
         />
@@ -152,9 +152,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="298.01361031518627"
+          x="301.6848966368405"
           y="0"
-          width="69.86509073543458"
+          width="67.70942610305461"
           height="8"
           fill="#b07219"
         />
@@ -162,9 +162,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="367.87870105062086"
+          x="369.39432273989513"
           y="0"
-          width="17.98901623686724"
+          width="17.433970996605986"
           height="8"
           fill="#427819"
         />
@@ -172,9 +172,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="385.8677172874881"
+          x="386.8282937365011"
           y="0"
-          width="11.91523400191022"
+          width="11.547593335390312"
           height="8"
           fill="#384d54"
         />
@@ -182,9 +182,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="397.78295128939834"
+          x="398.37588707189144"
           y="0"
-          width="18.861747851002868"
+          width="18.588321505708116"
           height="8"
           fill="#89e051"
         />
@@ -192,9 +192,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="406.6446991404012"
+          x="406.96420857759955"
           y="0"
-          width="15.642311365807068"
+          width="15.468219685282321"
           height="8"
           fill="#C1F12E"
         />
@@ -202,9 +202,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="412.2870105062083"
+          x="412.43242826288184"
           y="0"
-          width="14.712989493791786"
+          width="14.567571737118172"
           height="8"
           fill="#77d9fb"
         />
@@ -218,7 +218,7 @@
         Python
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        41.5%
+        43.1%
       </text>
     </g>
   </g>
@@ -229,7 +229,7 @@
         Go
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        30.0%
+        29.2%
       </text>
     </g>
   </g>
@@ -240,7 +240,7 @@
         Java
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        16.8%
+        16.2%
       </text>
     </g>
   </g>
@@ -251,7 +251,7 @@
         Makefile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        4.3%
+        4.2%
       </text>
     </g>
   </g></g><g transform="translate(225, 0)"><g transform="translate(0, 0)">
@@ -261,7 +261,7 @@
         Dockerfile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        2.9%
+        2.8%
       </text>
     </g>
   </g>
@@ -283,7 +283,7 @@
         Batchfile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        1.4%
+        1.3%
       </text>
     </g>
   </g>
