@@ -100,7 +100,7 @@
     <g data-testid="rank-circle"
           transform="translate(390.5, 47.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
-        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="18.44" />
+        <circle class="rank-circle" cx="-10" cy="8" r="40" stroke-dashoffset="18.41" />
         <g class="rank-text">
           <text x="-5" y="3" alignment-baseline="central"
                 dominant-baseline="central" text-anchor="middle"
@@ -116,7 +116,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Total Stars Earned:</text>
-      <text class="stat bold" x="219.01" y="12.5">766</text>
+      <text class="stat bold" x="219.01" y="12.5">767</text>
     </g>
   </g>
 <g transform="translate(0, 25)">
@@ -127,7 +127,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Total Commits:</text>
-      <text class="stat bold" x="219.01" y="12.5">5.8k</text>
+      <text class="stat bold" x="219.01" y="12.5">5.9k</text>
     </g>
   </g>
 <g transform="translate(0, 50)">
@@ -138,7 +138,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Total PRs:</text>
-      <text class="stat bold" x="219.01" y="12.5">925</text>
+      <text class="stat bold" x="219.01" y="12.5">953</text>
     </g>
   </g>
 <g transform="translate(0, 75)">
@@ -160,7 +160,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Contributed To:</text>
-      <text class="stat bold" x="219.01" y="12.5">58</text>
+      <text class="stat bold" x="219.01" y="12.5">59</text>
     </g>
   </g>
 <g transform="translate(0, 125)">
@@ -171,7 +171,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Total Repositories:</text>
-      <text class="stat bold" x="219.01" y="12.5">90</text>
+      <text class="stat bold" x="219.01" y="12.5">91</text>
     </g>
   </g>
     </svg>
