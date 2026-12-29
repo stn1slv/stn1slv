@@ -1,0 +1,19 @@
+name: Publish site
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'articles/**'
+      - 'img/article/**'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      # SITE_DEPLOY_TOKEN: fine-grained token for stn1slv/stn1slv.github.io only, with Actions: write.
+      - name: Start the site build in stn1slv/stn1slv.github.io
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+        run: gh api -X POST repos/stn1slv/stn1slv.github.io/actions/workflows/deploy.yml/dispatches -f ref=main
