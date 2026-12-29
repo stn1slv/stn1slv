@@ -6,6 +6,7 @@ on:
     paths:
       - 'articles/**'
       - 'img/article/**'
+      - 'infographics/**'
   workflow_dispatch:
 permissions: {}
 jobs:
