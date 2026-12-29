@@ -134,7 +134,7 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="172.4475407551902"
+          width="172.45903798170224"
           height="8"
           fill="#3572A5"
         />
@@ -142,9 +142,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="172.4475407551902"
+          x="172.45903798170224"
           y="0"
-          width="116.32074683015188"
+          width="116.01316883836985"
           height="8"
           fill="#00ADD8"
         />
@@ -152,9 +152,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="288.7682875853421"
+          x="288.4722068200721"
           y="0"
-          width="82.67953183781525"
+          width="82.25547546437483"
           height="8"
           fill="#b07219"
         />
@@ -162,9 +162,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="371.44781942315734"
+          x="370.7276822844469"
           y="0"
-          width="17.546885885467468"
+          width="17.456889381757694"
           height="8"
           fill="#427819"
         />
@@ -172,9 +172,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="388.9947053086248"
+          x="388.18457166620465"
           y="0"
-          width="10.429357670335795"
+          width="10.375866370945383"
           height="8"
           fill="#384d54"
         />
@@ -182,9 +182,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="399.4240629789606"
+          x="398.56043803715005"
           y="0"
-          width="18.163369095722445"
+          width="18.12149986138065"
           height="8"
           fill="#89e051"
         />
@@ -192,21 +192,21 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="407.587432074683"
+          x="406.6819378985307"
           y="0"
-          width="14.93869304723422"
+          width="15.404699196007762"
           height="8"
-          fill="#C1F12E"
+          fill="#f1e05a"
         />
       
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="412.52612512191723"
+          x="412.08663709453845"
           y="0"
-          width="14.473874878082764"
+          width="14.913362905461602"
           height="8"
-          fill="#77d9fb"
+          fill="#C1F12E"
         />
       
       
@@ -229,7 +229,7 @@
         Go
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        27.9%
+        27.8%
       </text>
     </g>
   </g>
@@ -240,7 +240,7 @@
         Java
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        19.8%
+        19.7%
       </text>
     </g>
   </g>
@@ -272,29 +272,29 @@
         Shell
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
-        2.0%
+        1.9%
       </text>
     </g>
   </g>
 <g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        JavaScript
+      </text>
+      <text x="180" y="10" class='lang-name' text-anchor="end">
+        1.3%
+      </text>
+    </g>
+  </g>
+<g transform="translate(0, 75)">
+    <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#C1F12E" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Batchfile
       </text>
       <text x="180" y="10" class='lang-name' text-anchor="end">
         1.2%
-      </text>
-    </g>
-  </g>
-<g transform="translate(0, 75)">
-    <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#77d9fb" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        RAML
-      </text>
-      <text x="180" y="10" class='lang-name' text-anchor="end">
-        1.1%
       </text>
     </g>
   </g></g>
