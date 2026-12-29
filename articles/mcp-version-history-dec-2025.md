@@ -126,7 +126,7 @@ Early versions of tools returned raw text blobs, forcing LLMs to "guess" how to 
 
 **New Feature: Elicitation (Form Mode)** 
 
-This version introduced the ability to invert the control flow. Previously, communication was strictly Client-initiated (Client asks, Server answers). With **Elicitation**, a server could pause execution and send an `elicitation/create` request back to the client.
+Servers could already send requests to the client for sampling and roots. This version added requests for user input. With **Elicitation**, a server could pause execution and send an `elicitation/create` request back to the client.
 
 -   **Use Case:** An agent invokes a `deploy_code` tool. Instead of failing because the "environment" parameter was missing, the server pauses and triggers a UI form on the client: "Please select deployment environment: Staging or Prod." This enabled **"Human-in-the-Loop"** safety checks for sensitive operations, preventing AI from taking irreversible actions based on guesses.
 
