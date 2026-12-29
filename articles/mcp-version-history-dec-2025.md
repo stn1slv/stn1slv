@@ -126,7 +126,7 @@ Early versions of tools returned raw text blobs, forcing LLMs to "guess" how to 
 
 **New Feature: Elicitation (Form Mode)** 
 
-This version introduced the ability to invert the control flow. Previously, communication was strictly Client-initiated (Client asks, Server answers). With **Elicitation**, a server could pause execution and send a `createMessage` request back to the client.
+Servers could already send requests to the client for sampling and roots. This version added requests for user input. With **Elicitation**, a server could pause execution and send an `elicitation/create` request back to the client.
 
 -   **Use Case:** An agent invokes a `deploy_code` tool. Instead of failing because the "environment" parameter was missing, the server pauses and triggers a UI form on the client: "Please select deployment environment: Staging or Prod." This enabled **"Human-in-the-Loop"** safety checks for sensitive operations, preventing AI from taking irreversible actions based on guesses.
 
@@ -145,9 +145,9 @@ The "Anniversary Release" addressed the final barriers to large-scale enterprise
 
 Previous versions assumed synchronous execution, meaning the HTTP connection remained open while a tool ran. This failed for long-running jobs like generating complex reports, training small models, or scanning massive codebases, which would inevitably trigger HTTP timeouts (usually after 30 to 60 seconds).
 
--   **Technical Detail:** The new **Tasks** primitive introduces a robust state machine with defined states: `queued`, `running`, `completed`, and `failed`.
+-   **Technical Detail:** The new **Tasks** primitive introduces a robust state machine with defined states: `working`, `input_required`, `completed`, `failed`, and `cancelled`.
 
--   **The Workflow:** Clients issue a "call-now, fetch-later" request. The server immediately returns a Task ID and closes the initial request, allowing the heavy lifting to happen in a background worker. The client can then poll for status (`GET /tasks/{id}`) or subscribe to updates. This decouples the request from the execution, allowing for resilient, asynchronous workflows that can survive network interruptions or client restarts.
+-   **The Workflow:** Clients issue a "call-now, fetch-later" request. The server immediately returns a Task ID and closes the initial request, allowing the heavy lifting to happen in a background worker. The client can then poll for status (`tasks/get`) or subscribe to updates. This decouples the request from the execution, allowing for resilient, asynchronous workflows that can survive network interruptions or client restarts.
 
 **New Feature: Sampling with Tools** 
 
@@ -192,6 +192,13 @@ MRTR (SEP-2322) resolves this by making all interactions strictly unidirectional
 -   **The Flow:** When a server needs more information, it returns an interim `InputRequiredResult` (`resultType: "input_required"`) containing the specific query (`inputRequests`) and a chunk of opaque, server-controlled `requestState`.
 -   **The Client Action:** The client collects the input (e.g., prompts the user or requests sampling) and retries the original request, passing the inputs in `inputResponses` along with the `requestState`.
 -   **The Goal:** Servers no longer need to initiate connections or maintain long-lived state tables, allowing them to run as simple, secure serverless functions.
+
+**Changed Feature: Tasks Become an Extension**
+
+The experimental Tasks API from version 2025-11-25 moved out of the core protocol and into an official extension, `io.modelcontextprotocol/tasks` (SEP-2663). The extension also changes the workflow:
+-   **Polling Only:** Clients poll with `tasks/get`. The blocking `tasks/result` method and `tasks/list` are removed.
+-   **Client Input:** A new `tasks/update` method carries input from the client to a running task.
+-   **Server Decides:** The server chooses when to return a task handle, but only to a client that declares the extension in the capabilities of the request.
 
 **New Feature: Feature Lifecycle & Deprecations**
 
